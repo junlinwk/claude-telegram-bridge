@@ -1,0 +1,6 @@
+{
+  "dmPolicy": "allowlist",
+  "allowFrom": ["your_telegram_id_here"],
+  "groups": {},
+  "pending": {}
+}
